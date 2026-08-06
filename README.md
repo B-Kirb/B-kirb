@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Brianna 👋
 
-<!--
-**B-Kirb/B-kirb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building AI-powered GTM systems — intent data, enrichment, and 
+agent-based automation for sales and prospecting workflows.
 
-Here are some ideas to get you started:
+🔧 **Stack:** Claude/Anthropic API, Python, JavaScript, HTML/CSS/SCSS, 
+Salesforce, 6sense, ZoomInfo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 **Featured:**
+- [nonprofit-account-intelligence](https://github.com/B-Kirb/nonprofit-account-intelligence) — AI-powered account research and outreach-drafting tool (React + Express + Claude API)
+- [prospecting-agent](https://github.com/B-Kirb/prospecting-agent) — Stateless, cost-capped prospecting agent (Python)
+
+💼 [LinkedIn](https://www.linkedin.com/in/brianna~kirby/)
